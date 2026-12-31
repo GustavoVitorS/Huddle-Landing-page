@@ -1,11 +1,53 @@
-# Frontend Mentor - Huddle landing-page-BR responsive challenge
-## Welcome! 👋
-## Another Frontend Mentor challenge completed, and translated into Brazilian Portugues.🔥
-## you can download and make the change you want to make the layout closer to the challenge.✔️
-![responsive](https://user-images.githubusercontent.com/94203956/151635068-ae1ded91-83d3-46be-9c09-4b61486f139c.PNG)📱
+<h1 align="center">Huddle Landing Page — PT-BR</h1>
 
-![150645324-9b35a126-3104-4997-bc5f-ddd0b5f15b68](https://user-images.githubusercontent.com/94203956/151634659-9651a901-9c4d-4e97-bc34-5da4c588d3fc.png)🖥️
+<p align="center"><strong>A single-screen Huddle introduction with a community interface illustration.</strong></p>
 
-## ⚠️ Note: "Huddle re" was not translated because it would look weird
-## for more challenges go to https://www.frontendmentor.io/home
-## And soon there will be more challenges completed in Brazilian Portuguese.💪
+<p align="center">
+  <a href="https://gustavovitors.github.io/Huddle-Landing-page/">Live Demo</a> ·
+  <a href="https://github.com/GustavoVitorS/Huddle-Landing-page">Source Code</a> ·
+  <a href="https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0">Frontend Mentor Challenge</a>
+</p>
+
+[![Huddle Landing Page in Brazilian Portuguese on desktop and mobile](docs/huddle-landing-page-showcase.png)](https://gustavovitors.github.io/Huddle-Landing-page/)
+
+## Overview
+
+A large mockup and a short registration pitch share a purple background. The composition ends with a group of social icons.
+
+## Features
+
+- Compare the two-column desktop layout with the centered mobile layout.
+- Inspect the registration button and the social controls beneath the pitch.
+
+## Built With
+
+**HTML** · **CSS**
+
+## Live Demo
+
+[Open the live project](https://gustavovitors.github.io/Huddle-Landing-page/) · [View the source on GitHub](https://github.com/GustavoVitorS/Huddle-Landing-page)
+
+## Project Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page markup in Brazilian Portuguese |
+| `style.css` | Stylesheet loaded by the page |
+| `images/` | Visual assets |
+| `docs/huddle-landing-page-showcase.png` | Desktop and mobile showcase |
+
+## Run Locally
+
+```bash
+git clone https://github.com/GustavoVitorS/Huddle-Landing-page.git
+cd Huddle-Landing-page
+```
+
+Open `index.html` in a browser. The stylesheet is already compiled. Edit `style.css` directly to change the styling.
+
+## Credits
+
+- Original design and challenge by [Frontend Mentor](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0).
+- Implementation and Brazilian Portuguese adaptation by [Gustavo Vitor de Souza](https://github.com/GustavoVitorS).
+
+[Explore the full PT-BR collection](https://github.com/GustavoVitorS/Frontend-mentor-challenges_PT-BR#challenge-28)
